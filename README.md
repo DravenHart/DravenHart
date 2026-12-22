@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./terminal.svg" alt="Terminal de Marcus Cavalcante — Engenharia de Software, programação e desenvolvimento de jogos" width="100%" />
+  <img src="./terminal.svg" alt="Marcus Cavalcante — DravenHart | Engenharia de Software e desenvolvimento de jogos" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/LeywinOF?tab=repositories"><strong>Repositórios</strong></a>
+  <a href="https://github.com/DravenHart?tab=repositories"><strong>Repositórios</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/marcus-cavalcante-9757a7285/"><strong>LinkedIn</strong></a>
 </p>
