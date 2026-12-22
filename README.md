@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./dravenhart-portfolio.svg" alt="Marcus Cavalcante, DravenHart — estudante de Engenharia de Software na UniEVANGÉLICA, com foco em desenvolvimento de software e jogos. Estudos: Java, Python, C, SQL, Git, PostgreSQL e Unreal Engine 5. Projetos: KAGE, VemParaCasa e DevLab." width="100%" />
+  <img src="./dravenhart-crimson.svg" alt="Marcus Cavalcante, DravenHart — estudante de Engenharia de Software na UniEVANGÉLICA, com foco em desenvolvimento de software e jogos. Estudos: Java, Python, C, SQL, Git, PostgreSQL e Unreal Engine 5. Projetos: KAGE, VemParaCasa e DevLab." width="100%" />
 </p>
 
 <p align="center">
