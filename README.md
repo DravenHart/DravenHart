@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./terminal.svg" alt="Marcus Cavalcante — DravenHart | Engenharia de Software e desenvolvimento de jogos" width="100%" />
+  <img src="./pixel-banner.svg" alt="Marcus Cavalcante — DravenHart | Engenharia de Software e desenvolvimento de jogos" width="100%" />
 </p>
 
 <p align="center">
